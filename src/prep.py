@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from logging_utils import setup_logger
+from utils.logging_utils import setup_logger
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 RAW_DIR = PROJECT_ROOT / "data" / "raw"

@@ -4,7 +4,6 @@ inference.py
 Carga el modelo entrenado y genera predicciones para el archivo de envío
 submission.csv.
 """
-
 import time
 from pathlib import Path
 
@@ -12,11 +11,11 @@ import joblib
 import numpy as np
 import pandas as pd
 
-from logging_utils import setup_logger
+from utils.logging_utils import setup_logger
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
-MODEL_PATH = PROJECT_ROOT / "artifacts" / "model.joblib"
+MODEL_PATH = PROJECT_ROOT / "src" / "model.joblib"
 INFERENCE_DIR = PROJECT_ROOT / "data" / "inference"
 PRED_DIR = PROJECT_ROOT / "data" / "predictions"
 OUT_PATH = PRED_DIR / "submission.csv"

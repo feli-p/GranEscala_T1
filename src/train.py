@@ -15,7 +15,7 @@ import pandas as pd
 from sklearn.linear_model import Ridge
 from sklearn.metrics import mean_squared_error
 
-from logging_utils import setup_logger
+from utils.logging_utils import setup_logger
 
 
 # --- Rutas / constantes ---
